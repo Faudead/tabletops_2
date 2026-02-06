@@ -1,0 +1,9 @@
+﻿/vendor/
+/storage/logs/*
+!/storage/logs/.gitkeep
+/config/config.local.php
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
